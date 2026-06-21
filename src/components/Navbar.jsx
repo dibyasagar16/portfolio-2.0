@@ -37,7 +37,7 @@ export default function Navbar() {
             <button onClick={() => scrollToSection("#hero")} className="flex items-center gap-2.5 group">
 
                 <span className="text-white font-semibold px-1.5 text-[25px] tracking-wide cursor-target cursor-none">
-                   <img src="../../public/favicon.png" alt="Logo" className='w-10 h-9' />
+                   <img src="/favicon.png" alt="Logo" className='w-10 h-9' />
                 </span>
             </button>
 
