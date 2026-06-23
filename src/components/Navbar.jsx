@@ -38,6 +38,10 @@ export default function Navbar() {
         };
     }, []);
 
+    const openResume = () => {
+        window.open('/Resume_Dibya.pdf', '_blank', 'noopener, noreferre');
+    }
+
     return (
 
 
@@ -108,8 +112,9 @@ export default function Navbar() {
 
                 </div>
                 <button
+                    onClick={openResume}
                     type="button"
-                    className="bg-white hover:bg-[#eaeaea] active:bg-[#d8d8d8] text-black font-semibold px-4.5 py-2 md:px-5.5 md:py-2.5 rounded-[12px] transition-all duration-200 text-[14.5px] leading-none tracking-tight shadow-md cursor-target cursor-none"
+                    className="bg-purple-600 hover:bg-purple-600 text-white font-semibold px-4.5 py-2 md:px-5.5 md:py-2.5 rounded-[12px] transition-all duration-200 text-[14.5px] leading-none tracking-tight shadow-md cursor-target cursor-none"
                 >
                     Resume
                 </button>
