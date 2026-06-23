@@ -4,6 +4,13 @@ import tailwindcss from '@tailwindcss/vite'
 import path from 'path'
 
 export default defineConfig({
+
+  server : {
+    allowedHosts: [
+      'b419-103-163-91-206.ngrok-free.app',
+    ]
+  },
+
   plugins: [
     react(),
     tailwindcss(),

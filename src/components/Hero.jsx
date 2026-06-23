@@ -10,7 +10,7 @@ export default function Hero() {
         <section className="h-screen flex items-center justify-center" id="hero">
             <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
                 {/* Main Heading */}
-                <h1 className="text-5xl md:text-7xl font-bold text-white leading-tight">
+                <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold text-white leading-tight">
                     Hi, I'm{" "}
                     <span className="">
                         Dibya Sagar Samal
@@ -23,7 +23,7 @@ export default function Hero() {
                 </h2>
 
                 {/* Description */}
-                <p className="mt-6 text-gray-200 text-lg max-w-2xl mx-auto leading-relaxed">
+                <p className="mt-6 text-gray-200 text-lg max-w-xl px-6 mx-auto leading-relaxed">
                     Building scalable cloud infrastructure, automating deployment
                     pipelines, and crafting modern web experiences using AWS,
                     Docker, Jenkins, Linux and React.

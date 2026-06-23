@@ -69,7 +69,6 @@ export default function App() {
 
   return (
     <>
-
       {/* Loader */}
       {loading && <Loader fadeOut={loaderFade} />}
 
@@ -126,7 +125,7 @@ export default function App() {
         {/* Scroll Indicator */}
         <div
           className={`
-            absolute
+            fixed
             bottom-4
             left-1/2
             -translate-x-1/2
