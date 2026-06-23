@@ -69,6 +69,7 @@ export default function App() {
 
   return (
     <>
+
       {/* Loader */}
       {loading && <Loader fadeOut={loaderFade} />}
 
@@ -87,6 +88,7 @@ export default function App() {
           backgroundColor: "#0E0B13",
         }}
       >
+
         {/* Dot Background */}
         <DotField
           dotRadius={1.5}
@@ -149,13 +151,14 @@ export default function App() {
             <div className="w-1 h-3 rounded-full bg-white animate-bounce" />
           </div>
         </div>
-
-        {/* Sections */}
-        <Skills />
-        <Projects />
-        <Experience />
-        <Contact />
-        <Footer />
+        <div className="overflow-x-hidden">
+          {/* Sections */}
+          <Skills />
+          <Projects />
+          <Experience />
+          <Contact />
+          <Footer />
+        </div>
       </div>
     </>
   );
