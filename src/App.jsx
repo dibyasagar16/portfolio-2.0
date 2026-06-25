@@ -132,7 +132,6 @@ export default function App() {
             z-20
             transition-all
             duration-700
-
             ${showScrollIndicator
               ? "opacity-100 translate-y-0"
               : "opacity-0 translate-y-4 pointer-events-none"

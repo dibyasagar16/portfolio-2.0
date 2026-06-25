@@ -58,30 +58,14 @@ export default function Contact() {
                 <form
                     ref={form}
                     onSubmit={sendEmail}
-                    className="
-          bg-zinc-950
-          border
-          border-zinc-800
-          rounded-2xl
-          p-8
-          space-y-6
-          "
+                    className="bg-zinc-950 border border-zinc-800 rounded-2xl p-8 space-y-6"
                 >
-
                     <input
                         type="text"
                         name="name"
                         placeholder="Your Name"
                         required
-                        className="
-            w-full
-            p-4
-            rounded-xl
-            bg-zinc-900
-            border
-            border-zinc-700
-            text-white
-            "
+                        className="w-full p-4 rounded-xl bg-zinc-900 border border-zinc-700 text-white"
                     />
 
                     <input
@@ -89,15 +73,7 @@ export default function Contact() {
                         name="email"
                         placeholder="Your Email"
                         required
-                        className="
-            w-full
-            p-4
-            rounded-xl
-            bg-zinc-900
-            border
-            border-zinc-700
-            text-white
-            "
+                        className="w-full p-4 rounded-xl bg-zinc-900 border border-zinc-700 text-white"
                     />
 
                     <textarea
@@ -105,68 +81,28 @@ export default function Contact() {
                         name="message"
                         placeholder="Your Message"
                         required
-                        className="
-            w-full
-            p-4
-            rounded-xl
-            bg-zinc-900
-            border
-            border-zinc-700
-            text-white
-            resize-none
-            "
+                        className="w-full p-4 rounded-xl bg-zinc-900 border border-zinc-700 text-white resize-none"
                     />
 
                     <button
                         type="submit"
                         disabled={loading}
-                        className="
-  w-full
-  py-4
-  rounded-xl
-  bg-purple-600
-  hover:bg-purple-500
-  text-white
-  font-semibold
-  transition
-  disabled:opacity-50
-  cursor-none
-  cursor-target
-  "
+                        className="w-full py-4 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-semibold
+                        transition disabled:opacity-50 cursor-none cursor-target"
                     >
                         {loading ? "Sending..." : "Send Message"}
                     </button>
-
                 </form>
             </div>
             {(status === "success" || status === "error") && (
-                <div
-                    className="
-        fixed
-        top-24
-        right-6
-        z-[9999]
-        transition-all
-        duration-500
-        translate-x-0
-        opacity-100
-        "
-                >
+                <div className="fixed top-24 right-6 z-[9999] transition-all duration-500 translate-x-0 opacity-100">
                     <div
-                        className={`
-      min-w-[320px]
-      rounded-xl
-      border
-      px-5
-      py-4
-      shadow-xl
-      backdrop-blur-md
-
-      ${status === "success"
+                        className={`min-w-[320px] rounded-xl border px-5 py-4 shadow-xl backdrop-blur-md
+                            ${status === "success"
                                 ? "bg-green-500/10 border-green-500/30 text-green-400"
                                 : "bg-red-500/10 border-red-500/30 text-red-400"
                             }
-    `}
+                        `}
                     >
                         <div className="flex items-center gap-3">
 
@@ -187,7 +123,6 @@ export default function Contact() {
                                         : "Please try again later."}
                                 </p>
                             </div>
-
                         </div>
                     </div>
                 </div>)}

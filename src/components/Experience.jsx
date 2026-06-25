@@ -69,54 +69,24 @@ export default function Experience() {
 
                     {/* Vertical Line */}
                     {/* Base Line */}
-                    <div
-                        className="
-  absolute
-  left-1/2
-  top-0
-  bottom-0
-  w-[2px]
-  bg-zinc-800
-  -translate-x-1/2
-  hidden md:block
-  "
-                    />
+                    <div className="absolute left-1/2 top-0 bottom-0 w-[2px] bg-zinc-800 -translate-x-1/2 hidden md:block" />
 
                     {/* Animated Line */}
                     <motion.div
                         style={{ scaleY }}
-                        className="
-  absolute
-  left-1/2
-  top-0
-  bottom-0
-  w-[2px]
-  bg-purple-500
-  origin-top
-  -translate-x-1/2
-  hidden md:block
-  shadow-lg
-  shadow-purple-500/80
-  "
+                        className="absolute left-1/2 top-0 bottom-0 w-[2px] bg-purple-500 origin-top -translate-x-1/2 hidden md:block shadow-lg shadow-purple-500/80"
                     />
-
                     {milestones.map((item, index) => (
                         <div
                             key={item.year}
-                            className={`
-                relative
-                flex
-                items-center
-                mb-16
-
-                ${index % 2 === 0
+                            className={`relative flex items-center mb-16
+                                ${index % 2 === 0
                                     ? "md:flex-row"
                                     : "md:flex-row-reverse"
                                 }
-              `}
+                            `}
                         >
                             {/* Card */}
-
                             <motion.div
                                 initial={{
                                     opacity: 0,
@@ -134,34 +104,10 @@ export default function Experience() {
                                     duration: 0.7,
                                     ease: "easeOut",
                                 }}
-                                className="
-  w-full
-  md:w-[45%]
-  bg-zinc-950
-  border
-  border-zinc-800
-  rounded-2xl
-  p-6
-  hover:border-purple-500
-  hover:shadow-lg
-  hover:shadow-blue-500/10
-  transition-all
-  duration-300
-  "
+                                className="w-full md:w-[45%] bg-zinc-950 border border-zinc-800 rounded-2xl p-6 hover:border-purple-500 hover:shadow-lg hover:shadow-blue-500/10 transition-all duration-300"
                             >
                                 <span
-                                    className="
-                  inline-block
-                  px-3
-                  py-1
-                  rounded-full
-                  text-sm
-                  bg-purple-500/10
-                  border
-                  border-purple-500/20
-                  text-purple-300
-                  mb-4
-                  "
+                                    className="inline-block px-3 py-1 rounded-full text-sm bg-purple-500/10 border border-purple-500/20 text-purple-300 mb-4"
                                 >
                                     {item.year}
                                 </span>
@@ -179,7 +125,6 @@ export default function Experience() {
                                             Current Position
                                         </span>
                                     )}
-
                                 </div>
 
                                 <p className="text-zinc-400 mt-4 leading-relaxed">
@@ -189,25 +134,11 @@ export default function Experience() {
 
                             {/* Timeline Dot */}
                             <div
-                                className="
-                hidden md:flex
-                absolute
-                left-1/2
-                -translate-x-1/2
-                w-5
-                h-5
-                rounded-full
-                bg-purple-500
-shadow-lg
-shadow-purple-500/80
-animate-pulse
-                z-10
-                "
+                                className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-5 h-5 rounded-full bg-purple-500 shadow-lg shadow-purple-500/80 animate-pulse z-10"
                             />
                         </div>
                     ))}
                 </div>
-
             </div>
         </section>
     );

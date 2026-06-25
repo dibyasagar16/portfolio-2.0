@@ -75,25 +75,7 @@ export default function Projects() {
                                         href={project.github}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="
-                                        flex
-                                        items-center
-                                        justify-center
-                                        gap-2
-                                        w-auto
-                                        py-3
-                                        rounded-xl
-                                        border
-                                         border-zinc-700
-                                         bg-zinc-900
-                                         text-zinc-300
-                                         hover:border-purple-500
-                                         hover:text-white
-                                        transition-all
-                                        duration-300
-                                        cursor-none
-                                        cursor-target
-                                    "
+                                        className="flex items-center justify-center gap-2 w-auto py-3 rounded-xl border border-zinc-700 bg-zinc-900 text-zinc-300 hover:border-purple-500 hover:text-white transition-all duration-300 cursor-none cursor-target"
                                     >
                                         <FaGithub />
                                         View Code
@@ -102,9 +84,7 @@ export default function Projects() {
                             </div>
                         </TiltedCard>
                     ))}
-
                 </div>
-
             </div>
         </section>
     );

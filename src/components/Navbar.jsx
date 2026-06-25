@@ -1,16 +1,5 @@
 import React, { useState, useEffect } from 'react';
 
-// const scrollToSection = (id) => {
-//     const element = document.querySelector(id);
-
-//     if (!element) return;
-
-//     window.lenis?.scrollTo(element, {
-//         offset: -100,
-//         duration: 1.5,
-//     });
-// };
-
 const scrollToSection = (id) => {
     const element = document.querySelector(id);
 
@@ -43,9 +32,6 @@ export default function Navbar() {
     }
 
     return (
-
-
-
         <nav
             className="relative px-4 py-3 md:px-8 md:py-4 flex items-center justify-between transition-all duration-300 select-none"
             style={{
@@ -56,9 +42,8 @@ export default function Navbar() {
             }}
         >
             <button onClick={() => scrollToSection("#hero")} className="flex items-center gap-2.5 group">
-
                 <span className="text-white font-semibold px-1.5 text-[25px] tracking-wide cursor-target cursor-none">
-                    <img src="/favicon.png" alt="Logo" className='w-10 h-9' />
+                    <img src="/logo.png" alt="Logo" className='w-10 h-9' />
                 </span>
             </button>
 
@@ -208,6 +193,7 @@ export default function Navbar() {
                     rounded-xl
                     font-semibold
                     "
+                            onClick={openResume}
                         >
                             Resume
                         </button>
